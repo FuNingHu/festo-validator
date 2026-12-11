@@ -1,0 +1,24 @@
+@if (applicationNode) {
+<div class="component">
+    <div class="section output-dropdowns">
+        <!-- Clears all four dropdowns back to "- Select -". -->
+        <ur-button class="reset-button" [type]="'filled'" (handleClick)="resetOutputs()">Reset</ur-button>
+        <!--
+            labelOutside false puts "signal N" in the dropdown header.
+            selectedOption must be undefined to show the yellow placeholder.
+        -->
+        <ur-dropdown
+            *ngFor="let index of outputSlots"
+            [label]="'signal ' + (index + 1)"
+            [labelOutside]="false"
+            [options]="optionLists[index]"
+            [selectedOption]="selectedAt(index)"
+            placeholder="- Select -"
+            [required]="true"
+            [clearable]="false"
+            [numberOfOptionsVisible]="8"
+            (selectionChange)="onOutputChange(index, $event)"
+        ></ur-dropdown>
+    </div>
+</div>
+}

@@ -1,0 +1,11 @@
+@use 'designtokens' as tokens;  /* You can add global styles to this file, and also import other style files */
+
+/* The open list is attached to document.body, under the application page. Lift it so a click selects an option. */
+.ur-dropdown-panel-container {
+  z-index: 10000;
+}
+
+.ur-dropdown-panel-container .ng-dropdown-panel,
+.ur-dropdown-panel-container .ng-option {
+  pointer-events: auto;
+}

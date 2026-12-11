@@ -1,0 +1,24 @@
+{
+        "application": {
+          "nodes": {
+            "funh-festo-validator-festo-validator-app": {
+              "title": "Festo Validator App",
+              "supportiveText": "Festo Validator App - Supportive Text"
+              }
+        }
+    },
+        "program": {
+          "tree": {
+            "nodes": {
+              "funh-festo-validator-festo-validator-prg": "Festo Validator Prg"
+          }
+        }
+      },
+        "program-node-labels": {
+            "festo-validator-prg": {
+                "nodeTitle": "Festo Validator",
+                "undefined": "{{ message }}",
+                "ready": "All application set ready."
+            }
+        }
+}

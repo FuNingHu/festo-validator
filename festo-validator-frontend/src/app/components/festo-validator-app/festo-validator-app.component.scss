@@ -1,0 +1,28 @@
+@import '../../../styles.scss';
+
+.component {
+  .section {
+    padding: 0.5rem 0.5rem 1rem;
+  }
+}
+
+.output-dropdowns {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 20rem;
+
+  ur-dropdown {
+    width: 100%;
+  }
+}
+
+.reset-button {
+  align-self: flex-start;
+}
+
+/* Empty required dropdown: paint the placeholder yellow. The warning border comes from ur-dropdown. */
+:host ::ng-deep .output-dropdowns .ur-dropdown-placeholder {
+  color: var(--color-font-warning);
+}
