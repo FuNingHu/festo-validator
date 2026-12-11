@@ -1,5 +1,12 @@
 # Angular contribution
 
+| | |
+| --- | --- |
+| First release | 2026-12-11 |
+| Last update | 2026-12-11 |
+| SDK | polyscopex-0.22.142 |
+| Author | funh |
+
 This project is a template example of a URCap containing a Web frontend and a Docker backend
 
 ## Build and Deploy Sample
