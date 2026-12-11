@@ -7,7 +7,7 @@
 | SDK | polyscopex-0.22.142 |
 | Author | funh |
 
-This project is a template example of a URCap containing a Web frontend and a Docker backend
+This project is a template example of a URCap containing a Web frontend showing linked validator between Application Node - Program Node
 
 ## Build and Deploy Sample
 
